@@ -1,0 +1,1 @@
+Welcome to the OnkoDICOM wiki! This is an ever-changing repository of information regarding OnkoDICOM. It contains usage information, troubleshooting, development/design decisions and justifications, as well some cursory information on the DICOM standard.
