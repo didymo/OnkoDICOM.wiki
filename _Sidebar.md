@@ -4,6 +4,7 @@ Usage
 * [Installation Instructions](Installation-Instructions)
   * [Ubuntu](Installation-Instructions#ubuntu)
   * [Windows](Installation-Instructions#windows)
+* [Compilation Guide](Compilation-Guide)
 
 Design Documents
 * [Main Window Restructure](Main-Window-Restructure)
