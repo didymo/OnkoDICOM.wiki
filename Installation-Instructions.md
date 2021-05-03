@@ -1,6 +1,7 @@
 ##### Table of contents
 [Ubuntu](#ubuntu)  
 [Windows](#windows)  
+[Plastimatch](#plastimatch)  
 
 <a name="ubuntu"/>
 
@@ -82,4 +83,18 @@ After the requirements are installed, you can run OnkoDICOM with the command:
 
 `python main.py`
 
-OnkoDICOM will always need to be run within the virtualenvironment, so make sure it is activated before attempting to run Onko.
+OnkoDICOM will always need to be run within the virtual environment, so make sure it is activated before attempting to run Onko.
+
+<a name="plastimatch"/>
+
+### Plastimatch
+
+To utilise OnkoDICOM's radiomics toolset, the external program Plastimatch is required.
+
+On Linux systems that use the APT package manager, the following command can be used:
+
+`sudo apt-get install plastimatch`
+
+For Windows, the binaries can be downloaded from [Plastimatch's SourceForge](https://sourceforge.net/projects/plastimatch/).
+
+**Note that in order to be able to use Plastimatch in OnkoDICOM on Windows, Plastimatch's binaries must be added to the system's PATH.** Plastimatch's installation wizard will give you the option to add Plastimatch to the system PATH for the current or all users. Alternatively, the binaries can be [manually added](https://www.architectryan.com/2018/08/31/how-to-change-environment-variables-on-windows-10/) to the system PATH.
