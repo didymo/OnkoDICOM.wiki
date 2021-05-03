@@ -4,6 +4,7 @@ Usage
 * [Installation Instructions](Installation-Instructions)
   * [Ubuntu](Installation-Instructions#ubuntu)
   * [Windows](Installation-Instructions#windows)
+  * [Plastimatch](Installation-Instructions#plastimatch)
 * [Compilation Guide](Compilation-Guide)
 
 Design Documents
