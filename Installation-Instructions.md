@@ -64,10 +64,10 @@ If you do not already have virtualenv installed into your global packages, execu
 
 First, clone the OnkoDICOM repository and switch to it:
 
-    git clone git clone https://github.com/Fincap/OnkoDICOM.git
+    git clone https://github.com/didymo/OnkoDICOM.git
     cd OnkoDICOM
 
-Then, create and activate the virtual environement:
+Then, create and activate the virtual environment:
 
     python -m virtualenv venv
     venv\Scripts\activate
