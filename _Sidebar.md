@@ -11,5 +11,8 @@ Design Documents
 * [Main Window Restructure](Main-Window-Restructure)
 * [Memory Issue Discussion](Memory-Issue-Discussion)
 
+Contribution
+* [Project Structure](Project-Structure)
+
 DICOM Resources
 * [Reading bytes](Reading-bytes)
