@@ -17,10 +17,10 @@ try it on a virtual machine such as [Virtualbox](https://www.virtualbox.org/)
 A premade Ubuntu virtual machine can be downloaded from 
 [OSBoxes](https://www.osboxes.org/).
 
-Onko requires virtualenv, python3-dev, gcc and git installed and can be
+Onko requires virtualenv, python3-dev, gcc, Libopengl0 and git installed and can be
 installed by running this command in the terminal.
 
-`sudo apt install virtualenv git python3-dev gcc`
+`sudo apt install virtualenv git python3-dev gcc libopengl0*`
 
 
 
