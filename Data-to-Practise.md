@@ -1,1 +1,0 @@
-There are practise DICOM files available [here](https://zenodo.org/record/5147737#.Yh8zw3VBwdE).
