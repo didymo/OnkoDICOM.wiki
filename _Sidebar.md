@@ -16,3 +16,4 @@ Contribution
 
 DICOM Resources
 * [Reading bytes](Reading-bytes)
+* [Practise DICOM Files](Data-to-pracise)
