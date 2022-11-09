@@ -22,6 +22,7 @@ installed by running this command in the terminal.
 
 `sudo apt install virtualenv git python3-dev gcc libopengl0*`
 
+OnkoDICOM uses poetry, please follow the poetry installation instructions here: https://python-poetry.org/docs/
 
 
 Clone the Onko repository
@@ -32,19 +33,16 @@ Enter the directory and create a virtual environment with a name of
 your choice, in this case it's venv.
 
     cd OnkoDICOM
-    virtualenv --python=python3 venv
+    `poetry config virtualenvs.in-project true`
+    `poetry install`
+    `poetry shell`
+    `pip install opencv-python`
+    `pip install pyradiomics`
+
 
 Note that when cloning into a PyCharm workspace, it is recommended to create a virtual environment from the terminal
 _outside_ of PyCharm, as PyCharm's built-in virtual environment creation often leads to issues with the pip version.
 
-Activate the virtual environment
-
-`source venv/bin/activate`
-
-Install the requirements
-
-    pip install -r pre-requirements.txt
-    pip install -r requirements.txt`
 
 You can execute Onko by running
 
