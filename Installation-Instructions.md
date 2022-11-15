@@ -8,11 +8,7 @@
 ### Ubuntu
 > Note: OnkoDICOM should work on other Linux distributions, however it has not been tested on them. If you identify any issues preventing OnkoDICOM from running on other Linux distributions, please make a ticket.
 
-*These instructions are based off this
-[comment](https://github.com/didymo/OnkoDICOM/issues/7#issuecomment-552151910)
-posted by @sjswerdloff*
-
-Onko can be installed on Ubuntu 18.04, if you do not run Ubuntu you can 
+Onko can be installed on Ubuntu 22.04, if you do not run Ubuntu you can 
 try it on a virtual machine such as [Virtualbox](https://www.virtualbox.org/) 
 A premade Ubuntu virtual machine can be downloaded from 
 [OSBoxes](https://www.osboxes.org/).
@@ -22,8 +18,9 @@ installed by running this command in the terminal.
 
 `sudo apt install virtualenv git python3-dev gcc libopengl0*`
 
-OnkoDICOM uses poetry, please follow the poetry installation instructions here: https://python-poetry.org/docs/
+OnkoDICOM uses poetry; please follow the poetry installation instructions here: https://python-poetry.org/docs/
 
+The update to python 3.10 has caused the installation to be not a smooth as is optimal. We are working through these issues.
 
 Clone the Onko repository
 
@@ -38,6 +35,16 @@ your choice, in this case it's venv.
     `poetry shell`
     `pip install opencv-python`
     `pip install pyradiomics`
+    `pip install pyside6`
+    `pip install dicompyler-core`
+    `pip install alphashape`
+    `pip install platipy`
+    `pip install imblearn`
+    `pip install kaplanmeier`
+    `pip install fuzzywuzzy`
+    `pip install pymedphys`
+    `pip install vtk`
+    `pip install python-Levenshtein`
 
 
 Note that when cloning into a PyCharm workspace, it is recommended to create a virtual environment from the terminal
@@ -53,29 +60,27 @@ You can execute Onko by running
 ### Windows
 
 In order to run OnkoDICOM on Windows, you will need to have installed:
-* _64-bit_ Python 3.7 or later. OnkoDICOM will not run on 64-bit computers that have a 32-bit version of Python installed. Additionally, OnkoDICOM has not been tested on 32-bit machines.
+* _64-bit_ Python 3.10. OnkoDICOM will not run on 64-bit computers that have a 32-bit version of Python installed. Additionally, OnkoDICOM has not been tested on 32-bit machines.
 * Visual Studio Build Tools
 
-If you do not already have virtualenv installed into your global packages, execute the command:
+OnkoDICOM uses poetry; please follow the poetry installation instructions here: https://python-poetry.org/docs/
 
-`pip install virtualenv`
+git clone https://github.com/didymo/OnkoDICOM.git
+cd OnkoDICOM
 
-First, clone the OnkoDICOM repository and switch to it:
+:: Set up virtual environment
 
-    git clone https://github.com/didymo/OnkoDICOM.git
-    cd OnkoDICOM
+poetry env use "C:\Users\User\AppData\Local\Programs\Python\Python310\python.exe"
 
-Then, create and activate the virtual environment:
+poetry config virtualenvs.in-project true
 
-    python -m virtualenv venv
-    venv\Scripts\activate
+poetry install
 
-If you get an error saying execution of scripts is disabled on your system, use [this solution](https://stackoverflow.com/a/4038991) to fix it.
+poetry shell
 
-Once you are within the virtual environment, install the requirements:
+pip install opencv-python
 
-    pip install -r pre-requirements.txt
-    pip install -r requirements.txt
+pip install pyradiomics
 
 After the requirements are installed, you can run OnkoDICOM with the command:
 
