@@ -53,7 +53,7 @@ You can execute Onko by running
 ### Windows
 
 In order to run OnkoDICOM on Windows, you will need to have installed:
-* _64-bit_ Python 3.10. OnkoDICOM will not run on 64-bit computers that have a 32-bit version of Python installed. Additionally, OnkoDICOM has not been tested on 32-bit machines.
+* _64-bit_ Python 3.9. OnkoDICOM will not run on 64-bit computers that have a 32-bit version of Python installed. Additionally, OnkoDICOM has not been tested on 32-bit machines.
 * Visual Studio Build Tools
 
 OnkoDICOM uses poetry; please follow the poetry installation instructions here: https://python-poetry.org/docs/
