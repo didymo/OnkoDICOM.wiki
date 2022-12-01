@@ -8,43 +8,36 @@
 ### Ubuntu
 > Note: OnkoDICOM should work on other Linux distributions, however it has not been tested on them. If you identify any issues preventing OnkoDICOM from running on other Linux distributions, please make a ticket.
 
-Onko can be installed on Ubuntu 22.04, if you do not run Ubuntu you can 
+Onko can be installed on Ubuntu 20.04, if you do not run Ubuntu you can 
 try it on a virtual machine such as [Virtualbox](https://www.virtualbox.org/) 
 A premade Ubuntu virtual machine can be downloaded from 
 [OSBoxes](https://www.osboxes.org/).
 
-Onko requires virtualenv, python3-dev, gcc, Libopengl0 and git installed and can be
+Ubuntu 22.04 is not supported.
+
+Onko requires virtualenv, python3-dev, gcc, Libopengl0, plastimatch and git installed and can be
 installed by running this command in the terminal.
 
-`sudo apt install virtualenv git python3-dev gcc libopengl0*`
+`sudo apt-get install plastimatch`
+`sudo apt-get install python3.9 python3.9-dev python3.9-full python3.9-venv virtualenv git gcc libopengl0 curl`
 
 OnkoDICOM uses poetry; please follow the poetry installation instructions here: https://python-poetry.org/docs/
 
-The update to python 3.10 has caused the installation to be not a smooth as is optimal. We are working through these issues.
+OnkoDICOM uses python3.9.
 
 Clone the Onko repository
 
 `git clone https://github.com/didymo/OnkoDICOM.git`
 
 Enter the directory and create a virtual environment with a name of
-your choice, in this case it's venv.
+your choice, in this case it's .venv.
+
 
     cd OnkoDICOM
     `poetry config virtualenvs.in-project true`
     `poetry install`
     `poetry shell`
-    `pip install opencv-python`
     `pip install pyradiomics`
-    `pip install pyside6`
-    `pip install dicompyler-core`
-    `pip install alphashape`
-    `pip install platipy`
-    `pip install imblearn`
-    `pip install kaplanmeier`
-    `pip install fuzzywuzzy`
-    `pip install pymedphys`
-    `pip install vtk`
-    `pip install python-Levenshtein`
 
 
 Note that when cloning into a PyCharm workspace, it is recommended to create a virtual environment from the terminal
@@ -70,7 +63,7 @@ cd OnkoDICOM
 
 :: Set up virtual environment
 
-poetry env use "C:\Users\User\AppData\Local\Programs\Python\Python310\python.exe"
+poetry env use "C:\Users\User\AppData\Local\Programs\Python\Python309\python.exe"
 
 poetry config virtualenvs.in-project true
 
