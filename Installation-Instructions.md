@@ -18,12 +18,55 @@ Ubuntu 22.04 is not supported.
 Onko requires virtualenv, python3-dev, gcc, Libopengl0, plastimatch and git installed and can be
 installed by running this command in the terminal.
 
+`sudo apt update`
+
 `sudo apt-get install plastimatch`
-`sudo apt-get install python3.9 python3.9-dev python3.9-full python3.9-venv virtualenv git gcc libopengl0 curl`
+
+OnkoDICOM uses python3.10.
+Ubuntu 20.04 does not support python 3.10 natively. pyenv will provide python 3.10
+
+To install python 3.10
+
+
+`sudo apt-get install git gcc libopengl0`
+
+
+`sudo apt-get install make build-essential libssl-dev zlib1g-dev \
+libbz2-dev libreadline-dev libsqlite3-dev wget curl llvm \
+libncursesw5-dev xz-utils tk-dev libxml2-dev libxmlsec1-dev libffi-dev liblzma-dev`
+
+`curl https://pyenv.run | bash`
+
+add the following entry to the ~/.bashrc file
+
+`# pyenv
+export PATH="$HOME/.pyenv/bin:$PATH"
+eval "$(pyenv init --path)"
+eval "$(pyenv virtualenv-init -)"`
+
+`source .bashrc`
+
+test pyenve is installed
+`pyenv --version`
+
+find the latest python 3.10 version
+
+`pyenv install --list  | grep -i 3.10`
+
+install
+
+`pyenv install 3.10.x`
+
+`pyenv global 3.10.x`
+
+test
+`python3 --version`
+
+references: https://github.com/pyenv/pyenv
+and https://brain2life.hashnode.dev/how-to-install-pyenv-python-version-manager-on-ubuntu-2004
 
 OnkoDICOM uses poetry; please follow the poetry installation instructions here: https://python-poetry.org/docs/
 
-OnkoDICOM uses python3.9.
 
 Clone the Onko repository
 
@@ -37,8 +80,6 @@ your choice, in this case it's .venv.
     `poetry config virtualenvs.in-project true`
     `poetry install`
     `poetry shell`
-    `pip install pyradiomics`
-
 
 Note that when cloning into a PyCharm workspace, it is recommended to create a virtual environment from the terminal
 _outside_ of PyCharm, as PyCharm's built-in virtual environment creation often leads to issues with the pip version.
