@@ -39,10 +39,10 @@ libncursesw5-dev xz-utils tk-dev libxml2-dev libxmlsec1-dev libffi-dev liblzma-d
 
 add the following entry to the ~/.bashrc file
 
-`# pyenv`
-`export PATH="$HOME/.pyenv/bin:$PATH"`
-`eval "$(pyenv init --path)"`
-`eval "$(pyenv virtualenv-init -)"`
+    `# pyenv`
+    `export PATH="$HOME/.pyenv/bin:$PATH"`
+    `eval "$(pyenv init --path)"`
+    `eval "$(pyenv virtualenv-init -)"`
 
 `source .bashrc`
 
