@@ -80,7 +80,7 @@ your choice, in this case it's .venv.
     `poetry config virtualenvs.in-project true`
     `poetry install`
     `poetry shell`
-    `poetry install pyradiomics`
+    `pip install pyradiomics`
 
 Note that when cloning into a PyCharm workspace, it is recommended to create a virtual environment from the terminal
 _outside_ of PyCharm, as PyCharm's built-in virtual environment creation often leads to issues with the pip version.
