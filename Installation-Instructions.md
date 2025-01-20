@@ -79,7 +79,7 @@ your choice, in this case it's .venv.
     cd OnkoDICOM
     `poetry config virtualenvs.in-project true`
     `poetry install`
-    `poetry shell`
+    `source .venv/bin/activate`
     `pip install pyradiomics`
 
 Note that when cloning into a PyCharm workspace, it is recommended to create a virtual environment from the terminal
