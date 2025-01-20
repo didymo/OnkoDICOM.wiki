@@ -14,6 +14,8 @@ A premade Ubuntu virtual machine can be downloaded from
 [OSBoxes](https://www.osboxes.org/).
 
 Ubuntu 22.04 is not supported.
+Ubuntu 24.04 is supported, with python 3.9.
+
 
 Onko requires virtualenv, python3-dev, gcc, Libopengl0, plastimatch and git installed and can be
 installed by running this command in the terminal.
