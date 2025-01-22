@@ -80,7 +80,7 @@ your choice, in this case it's .venv.
 
     cd OnkoDICOM
     `poetry config virtualenvs.in-project true`
-    `poetry install`
+    `poetry install --no-root`
     `source .venv/bin/activate`
     `pip install pyradiomics`
 
