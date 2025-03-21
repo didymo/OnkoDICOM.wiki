@@ -14,20 +14,17 @@ A premade Ubuntu virtual machine can be downloaded from
 [OSBoxes](https://www.osboxes.org/).
 
 Ubuntu 22.04 is not supported.
-Ubuntu 24.04 is supported, with python 3.9.
+Ubuntu 24.04 is supported, with python 3.12.
 
 
-Onko requires virtualenv, python3-dev, gcc, Libopengl0, plastimatch and git installed and can be
+Onko requires poetry, virtualenv, python3-dev, gcc, Libopengl0, plastimatch and git installed and can be
 installed by running this command in the terminal.
 
 `sudo apt update`
 
 `sudo apt-get install plastimatch`
 
-OnkoDICOM uses python3.10.
-Ubuntu 20.04 does not support python 3.10 natively. pyenv will provide python 3.10
-
-To install python 3.10
+OnkoDICOM uses python3.12.
 
 
 `sudo apt-get install git gcc libopengl0`
@@ -51,15 +48,15 @@ add the following entry to the ~/.bashrc file
 test pyenve is installed
 `pyenv --version`
 
-find the latest python 3.10 version
+find the latest python 3.12 version
 
-`pyenv install --list  | grep -i 3.10`
+`pyenv install --list  | grep -i 3.12`
 
 install
 
-`pyenv install 3.10.x`
+`pyenv install 3.12.x`
 
-`pyenv global 3.10.x`
+`pyenv global 3.12.x`
 
 test
 `python3 --version`
@@ -96,7 +93,7 @@ You can execute Onko by running
 ### Windows
 
 In order to run OnkoDICOM on Windows, you will need to have installed:
-* _64-bit_ Python 3.9. OnkoDICOM will not run on 64-bit computers that have a 32-bit version of Python installed. Additionally, OnkoDICOM has not been tested on 32-bit machines.
+* _64-bit_ Python 3.12. OnkoDICOM will not run on 64-bit computers that have a 32-bit version of Python installed. Additionally, OnkoDICOM has not been tested on 32-bit machines.
 * Visual Studio Build Tools
 
 OnkoDICOM uses poetry; please follow the poetry installation instructions here: https://python-poetry.org/docs/
