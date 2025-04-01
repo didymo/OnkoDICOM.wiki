@@ -26,22 +26,25 @@ installed by running this command in the terminal.
 
 OnkoDICOM uses python3.12.
 
+```
+sudo apt-get install git gcc libopengl0
 
-`sudo apt-get install git gcc libopengl0`
+sudo apt-get install make build-essential libssl-dev zlib1g-dev libbz2-dev libreadline-dev libsqlite3-dev wget curl llvm  libncursesw5-dev xz-utils tk-dev libxml2-dev libxmlsec1-dev libffi-dev liblzma-dev
 
-
-`sudo apt-get install make build-essential libssl-dev zlib1g-dev 
-libbz2-dev libreadline-dev libsqlite3-dev wget curl llvm 
-libncursesw5-dev xz-utils tk-dev libxml2-dev libxmlsec1-dev libffi-dev liblzma-dev`
+sudo apt-get install -y libxcb1 libxcb-cursor0 libxcb-glx0 libxcb-icccm4 libxcb-image0 libxcb-keysyms1 libxcb-randr0 libxcb-render0 libxcb-render-util0 libxcb-shape0 libxcb-shm0 libxcb-sync1 libxcb-util1 libxcb-xfixes0 libxcb-xi
+```
 
 `curl https://pyenv.run | bash`
 
 add the following entry to the ~/.bashrc file
 
-    `# pyenv`
-    `export PATH="$HOME/.pyenv/bin:$PATH"`
-    `eval "$(pyenv init --path)"`
-    `eval "$(pyenv virtualenv-init -)"`
+```
+# pyenv
+export PATH="$HOME/.pyenv/bin:$PATH"
+eval "$(pyenv init --path)"
+eval "$(pyenv virtualenv-init -)"
+```
+
 
 `source .bashrc`
 
@@ -74,13 +77,13 @@ Clone the Onko repository
 Enter the directory and create a virtual environment with a name of
 your choice, in this case it's .venv.
 
-
+```
     cd OnkoDICOM
-    `poetry config virtualenvs.in-project true`
-    `poetry install --no-root`
-    `source .venv/bin/activate`
-    `pip install pyradiomics`
-
+    poetry config virtualenvs.in-project true
+    poetry install --no-root
+    source .venv/bin/activate
+    pip install pyradiomics
+```
 Note that when cloning into a PyCharm workspace, it is recommended to create a virtual environment from the terminal
 _outside_ of PyCharm, as PyCharm's built-in virtual environment creation often leads to issues with the pip version.
 
