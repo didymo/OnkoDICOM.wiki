@@ -6,7 +6,7 @@
 <a name="ubuntu"/>
 
 ### Ubuntu
-> Note: OnkoDICOM should work on other Linux distributions, however it has not been tested on them. If you identify any issues preventing OnkoDICOM from running on other Linux distributions, please make a ticket.
+> Note: OnkoDICOM should work on other Linux distributions; however, it has not been tested on them. If you identify any issues preventing OnkoDICOM from running on other Linux distributions, please make a ticket.
 
 Onko can be installed on Ubuntu 20.04, if you do not run Ubuntu you can 
 try it on a virtual machine such as [Virtualbox](https://www.virtualbox.org/) 
@@ -14,7 +14,7 @@ A premade Ubuntu virtual machine can be downloaded from
 [OSBoxes](https://www.osboxes.org/).
 
 Ubuntu 22.04 is not supported.
-Ubuntu 24.04 is supported, with python 3.12.
+Ubuntu 24.04 is supported, with python 3.11.
 
 
 Onko requires poetry, virtualenv, python3-dev, gcc, Libopengl0, plastimatch and git installed and can be
@@ -24,7 +24,7 @@ installed by running this command in the terminal.
 
 `sudo apt-get install plastimatch`
 
-OnkoDICOM uses python3.12.
+OnkoDICOM uses python3.11.
 
 ```
 sudo apt-get install git gcc libopengl0
@@ -51,15 +51,15 @@ eval "$(pyenv virtualenv-init -)"
 test pyenve is installed
 `pyenv --version`
 
-find the latest python 3.12 version
+find the latest python 3.11 version
 
-`pyenv install --list  | grep -i 3.12`
+`pyenv install --list  | grep -i 3.11`
 
 install
 
-`pyenv install 3.12.x`
+`pyenv install 3.11.x`
 
-`pyenv global 3.12.x`
+`pyenv global 3.11.x`
 
 test
 `python3 --version`
@@ -96,7 +96,7 @@ You can execute Onko by running
 ### Windows
 
 In order to run OnkoDICOM on Windows, you will need to have installed:
-* _64-bit_ Python 3.12. OnkoDICOM will not run on 64-bit computers that have a 32-bit version of Python installed. Additionally, OnkoDICOM has not been tested on 32-bit machines.
+* _64-bit_ Python 3.11. OnkoDICOM will not run on 64-bit computers that have a 32-bit version of Python installed. Additionally, OnkoDICOM has not been tested on 32-bit machines.
 * Visual Studio Build Tools
 
 OnkoDICOM uses poetry; please follow the poetry installation instructions here: https://python-poetry.org/docs/
